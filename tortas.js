@@ -62,8 +62,8 @@ window.MALIBU_TORTAS = {
     ],
     bizcochos: ["Vainilla", "Chocolate"],
     disenos: [
-      ["Diseño básico", 10000],
-      ["Diseño con foto, guindas con glitter o mayor elaboración", 12000],
+      ["Diseño básico", 12000],
+      ["Diseño con foto, guindas con glitter o mayor elaboración", 14000],
     ],
   },
 
